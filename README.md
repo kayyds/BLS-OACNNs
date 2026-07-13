@@ -1,5 +1,9 @@
 # BLS-OACNNs
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19414234.svg)](https://doi.org/10.5281/zenodo.19414234)
+[![Version DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21333798.svg)](https://doi.org/10.5281/zenodo.21333798)
+# BLS-OACNNs
+
 Official PyTorch implementation of **“Efficient 3D Semantic Segmentation by
 Integrating Broad Learning and Sparse Convolution.”** BLS-OACNNs replaces a
 configurable prefix of OA-CNN encoder blocks with broad-learning blocks to
