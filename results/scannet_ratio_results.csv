@@ -1,0 +1,6 @@
+bls_ratio,miou,trainable_params_m,training_time_h,provenance
+0.0,74.72,39.30,13.85,manuscript_reported
+0.4,75.60,28.66,8.80,manuscript_reported
+0.6,74.44,25.13,9.50,manuscript_reported
+0.8,74.36,22.87,8.78,manuscript_reported
+1.0,74.41,21.05,9.90,manuscript_reported

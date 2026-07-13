@@ -1,0 +1,14 @@
+BLS-OACNNs
+Copyright (c) 2026 kayyds
+
+This repository is based in part on Pointcept
+(https://github.com/Pointcept/Pointcept), Copyright (c) 2023 Pointcept,
+which is distributed under the MIT License. Original source headers and
+copyright notices are retained where present.
+
+The OA-CNN sparse backbone and the BLS integration are used to reproduce the
+research described by this project. Modifications in this repository include
+the broad-learning blocks, hybrid encoder selection, experiment
+configurations, profiling utilities, and reproducibility documentation.
+
+Third-party Python and CUDA packages remain subject to their own licenses.

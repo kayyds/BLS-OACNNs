@@ -1,0 +1,3 @@
+method,miou,trainable_params_m,training_time_h,provenance
+OA-CNNs,69.94,51.49,13.51,manuscript_reported
+BLS-OACNNs,68.90,28.66,9.39,manuscript_reported

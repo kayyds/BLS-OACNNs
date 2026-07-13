@@ -1,0 +1,5 @@
+configuration,miou,provenance
+Complete,75.60,manuscript_reported
+Without enhancement,74.91,manuscript_reported
+Without mapper,75.24,manuscript_reported
+MLP solver substitute,75.03,manuscript_reported

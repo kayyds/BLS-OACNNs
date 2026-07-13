@@ -1,0 +1,4 @@
+method,miou,macc,oa,trainable_params_m,training_time_h,provenance
+OA-CNNs,76.01,83.45,91.47,51.49,17.85,manuscript_reported
+Slim OA-CNNs,74.72,83.52,90.89,39.30,13.85,manuscript_reported
+BLS-OACNNs,75.60,83.83,91.20,28.66,8.80,manuscript_reported

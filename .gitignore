@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+build/
+dist/
+
+# Editors and operating systems
+.idea/
+.vscode/
+.agents/
+.codex/
+.DS_Store
+Thumbs.db
+
+# Raw and processed datasets (keep pointcept/datasets source code)
+/data/
+/dataset/
+/datasets_raw/
+
+# Experiments, logs, caches, and generated reports
+/exp/
+/outputs/
+/logs/
+/wandb/
+/tensorboard/
+/.cache/
+/tmp/
+*.log
+*.out
+
+# Model checkpoints
+*.pth
+*.pt
+*.ckpt
+!/checkpoints/README.md
+
+# Locally generated profiling exports
+/results/generated/

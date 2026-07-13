@@ -1,0 +1,14 @@
+class_index,class_name,iou,accuracy,provenance
+0,ceiling,0.9163,0.9424,local_log_last_validation
+1,floor,0.9585,0.9688,local_log_last_validation
+2,wall,0.7852,0.9747,local_log_last_validation
+3,beam,0.0002,0.0021,local_log_last_validation
+4,column,0.1751,0.1791,local_log_last_validation
+5,window,0.4854,0.5198,local_log_last_validation
+6,door,0.3970,0.4320,local_log_last_validation
+7,table,0.7845,0.8951,local_log_last_validation
+8,chair,0.8763,0.9697,local_log_last_validation
+9,sofa,0.2655,0.5965,local_log_last_validation
+10,bookcase,0.7120,0.7653,local_log_last_validation
+11,board,0.6718,0.7813,local_log_last_validation
+12,clutter,0.5802,0.7295,local_log_last_validation

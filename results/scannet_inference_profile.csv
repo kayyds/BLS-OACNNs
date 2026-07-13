@@ -1,0 +1,1 @@
+method,config,checkpoint,num_scenes,warmup_scenes,tta_count,mean_time_s,std_time_s,throughput_scenes_per_s,avg_allocated_memory_mb,peak_allocated_memory_mb,hardware
